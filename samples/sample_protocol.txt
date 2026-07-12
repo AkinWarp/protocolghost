@@ -1,0 +1,19 @@
+Arduino Temperature Sensor Stability Lab
+
+Objective: Measure room temperature with a digital sensor and determine whether the sampling interval affects the stability of the recorded data.
+
+Safety: Disconnect USB power before changing any wire. Do not connect the sensor data pin directly to 5 V.
+
+1. Inspect the Arduino, breadboard, jumper wires, and temperature sensor for visible damage.
+2. Disconnect USB power before assembling the circuit.
+3. Connect sensor VCC to 5 V, GND to ground, and the data output to digital pin 2.
+4. Verify all three connections against the circuit diagram before reconnecting power.
+5. Upload the provided sketch and open Serial Monitor at 9600 baud.
+6. Wait 30 seconds for the sensor reading to stabilize.
+7. Record the room-temperature reference value from the laboratory thermometer.
+8. Record one sensor reading every 2 seconds for 60 seconds.
+9. Save the Serial Monitor data as a CSV file with timestamp and temperature columns.
+10. Calculate the mean and standard deviation of the temperature readings.
+11. Plot temperature versus time and discuss any outliers or protocol deviations.
+
+Submit: circuit photo, raw CSV, temperature-versus-time graph, mean, standard deviation, and a short error discussion.
